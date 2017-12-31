@@ -1,1 +1,3 @@
 Welcome to the XF2-DeveloperDocs wiki!
+
+> **PRO TIP:** If you're following the XenForo guide [Let's build an add-on](https://xenforo.com/xf2-docs/dev/lets-build-an-add-on/), I highly recommend that (if you haven't already), you read the [development commands section](https://xenforo.com/xf2-docs/dev/development-tools/#development-commands) and pay close attention to the commands for running an install/upgrade/uninstall step. I missed this when skimming the guide which caused me several issues later on.
